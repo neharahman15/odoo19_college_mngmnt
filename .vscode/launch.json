@@ -1,0 +1,21 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Python Debugger: Current File",
+            "type": "debugpy",
+            "request": "launch",
+            "python": "/home/trainee/odoo19/.venv/bin/python3",
+            "program": "${workspaceFolder}/server-code/odoo-bin",
+            "args": [
+                "--config=${workspaceFolder}/odoo19.conf",
+                "--database=newdb",
+                "--update=sale_customisation",
+            ],
+            "console": "integratedTerminal"
+        }
+    ]
+}

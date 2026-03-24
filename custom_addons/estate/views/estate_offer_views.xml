@@ -1,0 +1,29 @@
+<odoo>
+
+
+
+ <!-- List View for Estate Tag -->
+    <record id="view_estate_offer" model="ir.ui.view">
+        <field name="name">estate.property.offer.list</field>
+        <field name="model">estate.property.offer</field>
+        <field name="arch" type="xml">
+            <list>
+                <field name="amount"/>
+                <field name="property_id"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="action_estate_offer" model="ir.actions.act_window">
+    <field name="name">Estate offer</field>
+    <field name="res_model">estate.property.offer</field>
+    <field name="view_mode">list</field>
+    </record>
+
+
+        
+<menuitem id="estate_offer" 
+        name="estate_offer"
+        parent="menu_estate_settings"
+        action="action_estate_offer"/>
+</odoo>

@@ -1,0 +1,15 @@
+{
+    'name': 'Estate',
+    'version': '1.0',
+    'summary': 'Estate Management',
+    'category': 'Real Estate',
+    'depends': ['base','product'],
+    'data': ['security/ir.model.access.csv',
+             'views/estate_property_views.xml',
+             'views/estate_property_type_views.xml',
+             'views/estate_tag_views.xml',
+             'views/estate_customer_views.xml',
+             'views/estate_offer_views.xml'],
+    'installable': True,
+    'application': True,
+}

@@ -1,0 +1,12 @@
+ cd /home/trainee/odoo19 ; /usr/bin/env /home/trainee/odoo19/.venv/bin/python /home/trainee/.vscode/extensions/ms-python.debugpy-2025.18.0-linux-x64/bundled/libs/debugpy/adapter/../../debugpy/launcher 58141 -- /home/trainee/odoo19/server-code/odoo-bin --config=/home/trainee/odoo19/odoo19.conf --database=odoo --update=sale_customisation 
+[options]
+addons_path = /home/trainee/odoo19/server-code/addons,/home/trainee/odoo19/custom_addons
+
+
+admin_passwd = 1
+db_host = localhost
+db_port = 5432
+db_user = odoo19
+db_password = 1
+http_port = 8907
+
